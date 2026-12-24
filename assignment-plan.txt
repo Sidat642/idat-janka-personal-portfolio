@@ -1,0 +1,70 @@
+CSS GRID AND FLEXBOX WEBSITE PROJECT
+STUDENT: SIDAT JANKA
+MATRICULATION NUMBER: 22316064
+MAJOR: COMPUTER SCIENCE
+COURSE: INTERNET AND WEB PROGRAMMING 1
+INSTITUTION: THE UNIVERSITY OF THE GAMBIA
+
+PART 1: READING CHECK
+
+1. What kind of layout problem is CSS Grid useful for?
+CSS Grid is useful for arranging content in rows and columns. It is suitable for larger page layouts and sections that need two-dimensional arrangement.
+
+2. What kind of layout problem is Flexbox useful for?
+Flexbox is useful for arranging and aligning items in one direction, either in a row or a column.
+
+3. Give one example of where you expect to use Grid in your project.
+I will use CSS Grid to arrange the skills and project cards in columns.
+
+4. Give one example of where you expect to use Flexbox in your project.
+I will use Flexbox to align the logo and navigation links in the header.
+
+5. What will you check to make sure your site works on a phone-sized screen?
+I will check that the text fits, images do not overflow, navigation links remain usable, cards stack properly, and the page does not have horizontal scrolling.
+
+PART 2: CHOSEN WEBSITE PROJECT
+
+Project idea: Student or personal portfolio.
+
+PART 3: PLAN BEFORE CODING
+
+Intended audience:
+Lecturers, fellow students and visitors interested in learning about my academic interests and work.
+
+Main purpose:
+To introduce myself as a Computer Science student and present my learning areas and projects.
+
+Information and features:
+- Introduction and student information.
+- About me section.
+- Skills and learning areas.
+- Projects and practice section.
+- Contact information.
+- Navigation menu and footer.
+
+Desktop layout sketch (description):
+A top navigation bar, followed by a two-column introduction area. The About section uses two columns. Skills and projects are displayed as cards in a grid. A contact section and footer appear at the bottom.
+
+Mobile layout sketch (description):
+The navigation links wrap neatly. The introduction and About sections become one column. Skills and project cards stack vertically. The footer items also stack vertically.
+
+CSS Grid area:
+The hero layout and the skills and project card sections use Grid.
+
+Flexbox area:
+The navigation bar, project card content and footer use Flexbox.
+
+Visual style:
+A simple navy, white and light teal colour scheme, clear headings, readable Arial font, consistent spacing and a clean layout.
+
+PART 4: BUILD REQUIREMENTS
+
+The website is built with HTML and CSS. It includes semantic elements such as header, nav, main, section, article and footer. It has more than four content sections, uses CSS Grid and Flexbox, and includes media queries for smaller screens.
+
+PART 5: TEST AND IMPROVE
+
+Before submission, open the website in a browser and check it at desktop and mobile widths. Confirm that text fits, navigation works, cards resize or stack, spacing is consistent, and there is no horizontal scrolling. Also check that the HTML and CSS files are organized clearly.
+
+SUBMISSION REMINDER
+
+Upload the complete project source code to a GitHub repository, publish the website with GitHub Pages, and submit the repository link, live website link and the 150–250 word project note on Google Classroom.

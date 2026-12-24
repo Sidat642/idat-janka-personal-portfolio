@@ -1,0 +1,16 @@
+PROJECT NOTE
+
+Project type, audience and purpose:
+This project is a student personal portfolio website. Its intended audience includes lecturers, fellow students and people who want to learn about my academic interests. The purpose of the website is to introduce me, show the areas I am learning, and provide a place where I can display my coursework and future projects.
+
+Use of CSS Grid:
+I used CSS Grid to arrange the main hero area into two columns and to organize the skills and project cards. Grid is suitable because it makes it easier to arrange content in rows and columns and keep the layout organized.
+
+Use of Flexbox:
+I used Flexbox in the navigation bar to align the logo and menu links in one row. I also used it inside project cards and in the footer because these areas need items to be aligned in one direction.
+
+Responsive design:
+I added media queries so that the layout changes on smaller screens. The navigation can wrap, the hero and about sections become one column, and the cards stack on narrow screens. This helps the website remain readable on phones.
+
+Challenge and solution:
+One challenge was arranging the content so that it looks organized on both desktop and mobile screens. I addressed this by using Grid for the main content layouts, Flexbox for alignment, and media queries to adjust the columns and spacing at smaller screen widths.
